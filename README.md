@@ -1,6 +1,6 @@
 # A Blueprint for the Regularity of Cographic Matroids
 
-This blueprint was written for the [Seymour Project](https://github.com/Ivan-Sergeyev/seymour), which aims to formalize Seymour's Matroid Decomposition Theorem in Lean4. Thanks to [Martin Dvorak](https://github.com/madvorak) and others on the Lean4 Zulip channel for helping me pick out this project.
+This blueprint was written for the [Seymour Project](https://github.com/Ivan-Sergeyev/seymour), which aims to formalize Seymour's Matroid Decomposition Theorem in Lean4. Thanks to [Martin Dvorak](https://github.com/madvorak) and others on the Lean4 Zulip channel for helping me pick out this project. The .sty file was written by [Evan Chen](https://github.com/vEnhance).
 
 ## An Overview of the Proof
 This blueprint proves that every cographic matroid is regular.
@@ -20,4 +20,5 @@ We go through the following steps in our proof:
 ## References
 
 [K. Truemper – Matroid Decomposition](https://www2.math.ethz.ch/EMIS/monographs/md/)
+
 [J. Oxley – Matroid Theory](https://doi.org/10.1093/acprof:oso/9780198566946.001.0001)
